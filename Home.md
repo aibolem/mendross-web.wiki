@@ -1,6 +1,8 @@
 [Welcome to the mendross-web wiki!
 ](https://github.com/aibolem/mendross-web/wiki/Home)
 
+An open-source online tool that compute Mono, Di and Trihybrid cross using punnett square
+
 see: https://github.com/barionleg/ABC_ub_particles/wiki
 
 [![image](https://github.com/user-attachments/assets/f13912ba-189b-4d50-a8b6-44de1acd0793)
