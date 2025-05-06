@@ -76,4 +76,4 @@ Or:
 - `/public` contains CSS and JS static files (including Materials)
 
 
-გენეტიკური გენეტიკვოსი ლი. ბ.
+გენეტიკური გენეტიკვოსი Д℞.ug ლი. ბ.
