@@ -1,6 +1,8 @@
 [Welcome to the mendross-web wiki!
 ](https://github.com/aibolem/mendross-web/wiki/Home)
 
+more at L disk (github clones)
+
 ![image](https://github.com/user-attachments/assets/5041af0a-b05f-4ccc-aefa-f8a37ceaec23)
 
 
