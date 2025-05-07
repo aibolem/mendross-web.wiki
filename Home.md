@@ -1,6 +1,9 @@
 [Welcome to the mendross-web wiki!
 ](https://github.com/aibolem/mendross-web/wiki/Home)
 
+![image](https://github.com/user-attachments/assets/5041af0a-b05f-4ccc-aefa-f8a37ceaec23)
+
+
 # Mendelian ₾enetics
 
 An open-source online tool that compute Mono, Di and Trihybrid cross using punnett square
@@ -20,8 +23,13 @@ https://github.com/aibolem/mendross/wiki
 [![image](https://github.com/user-attachments/assets/f13912ba-189b-4d50-a8b6-44de1acd0793)
 ](https://web.archive.org/web/20180822234319/http://mendross.com/gentein)
 
+# Закон_Харди_—_Вайнберга
 
+https://ru.wikipedia.org/wiki/Закон_Харди_—_Вайнберга
 
+![image](https://github.com/user-attachments/assets/6287ca14-bc49-4c21-b5e0-da66b44cc34c)
+
+#### Закон Харди — Вайнберга для двух аллелей: по оси абсцисс показаны частоты аллелей p и q, по оси ординат — частоты генотипов. Каждая кривая соответствует одному из трёх возможных генотипов
 
 <p align="center">
   <b>Main Links</b><br>
