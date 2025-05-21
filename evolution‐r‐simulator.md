@@ -7,6 +7,8 @@ https://barionleg.github.io/evolution-r-simulator/index.html
 
 ![image](https://github.com/user-attachments/assets/f70ff91b-7e1d-4ac1-962d-0ac34ca22051)
 
+# bökmärks lokalt ₾G entalpi entropi diagram för Д'вatten och Ånga: 20250511_₾G-entalpi–entropi‐diagram‐for‐vatten‐och‐anga
+
 
 https://ru.wikipedia.org/wiki/Закон_Харди_—_Вайнберга
 
