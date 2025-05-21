@@ -1,7 +1,7 @@
 [Welcome to the evolution-r-simulator wiki!
 ](https://github.com/barionleg/evolution-r-simulator/wiki/Home)
 
-Mendelian genetics
+Mendelian [менделёвских] genetics
 
 https://barionleg.github.io/evolution-r-simulator/index.html
 
