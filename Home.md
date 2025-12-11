@@ -6,13 +6,13 @@ more at L disk (github clones) & Abc_particles @disk
 ![image](https://github.com/user-attachments/assets/5041af0a-b05f-4ccc-aefa-f8a37ceaec23)
 
 
-# Mendelian ₾enetics
+# Mendelian ₾enetics  (m'ЭиძელიÅჼ 📎 GЭჼᵉ햐k, just med iKOREAИ ტი 'ჹ' (i_КОПЕЕК icKooPᵉᵉk inspiracsion av 880 (800) Jµ_b_ilᵉᵉ  ჟµბილე (@Jµბilᵉᵉჼ).
 
 An open-source online tool that compute Mono, Di and Trihybrid cross using punnett square
 
 see: https://github.com/barionleg/ABC_ub_particles/wiki
 
-&
+# & CLI (command line interface) lokalt version (🚂lokÅвтØ ёлпэр 🚂lokÅвტი JubilÄRisTᵉᵉჼи и.в.): mendross
 
 https://github.com/aibolem/mendross/wiki
 
